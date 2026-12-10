@@ -1,10 +1,16 @@
-﻿namespace Webshop_App
+﻿using Webshop_App.Menus;
+
+namespace Webshop_App
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Webshop webshop = new Webshop();
+            webshop.GenerateMockData();
+
+            Console.WriteLine("Webshop");
+            MainMenu.Show(webshop);
         }
     }
 }
